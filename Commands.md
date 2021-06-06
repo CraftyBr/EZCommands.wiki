@@ -20,9 +20,9 @@
   
 **Permissions:**  
     - EZCommands.commands.heal  
-    - EZCommands.commands.heal.others
-    - EZCommands.commands.heal.silent
-    - EZCommands.commands.heal.modifiers 
+    - EZCommands.commands.heal.others  
+    - EZCommands.commands.heal.silent  
+    - EZCommands.commands.heal.modifiers   
 
 # Currently Working on:  
 
